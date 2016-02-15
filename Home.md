@@ -1,0 +1,20 @@
+## サーボモータデバイス取得
+
+参考: Raspberry Pi でI2C: 温度センサーを使う - 猫ぱーんち！ http://d.hatena.ne.jp/penkoba/20131215/1387119945
+
+```
+$ sudo /usr/sbin/i2cdetect -y 0
+```
+or
+```
+$ sudo /usr/sbin/i2cdetect -y 1
+```
+
+
+## セットアップ方法
+
+```
+$ sudo apt-get install i2c-tools
+$ npm install i2c
+$ npm install pca9685
+```
