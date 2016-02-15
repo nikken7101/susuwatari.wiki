@@ -25,3 +25,13 @@ $ npm install pca9685
 ## SG-90 パルス
 
 ![SG-90_pulse.jpg](https://raw.githubusercontent.com/nikken7101/susuwatari/master/images/SG-90_pulse.jpg)
+
+
+## チャネルマッピング
+
+![channel_mapping.jpg](https://raw.githubusercontent.com/nikken7101/susuwatari/master/images/channel_mapping.jpg)
+
+
+## オーディオ (音声入力) セッティング
+
+![audio_setting.jpg](https://raw.githubusercontent.com/nikken7101/susuwatari/master/images/audio_setting.jpg)
