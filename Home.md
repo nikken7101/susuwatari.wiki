@@ -24,4 +24,4 @@ $ npm install pca9685
 
 ## SG-90 パルス
 
-![SG-90_pulse.jpg](images/SG-90_pulse.jpg)
+![SG-90_pulse.jpg](https://raw.githubusercontent.com/nikken7101/susuwatari/master/images/SG-90_pulse.jpg)
